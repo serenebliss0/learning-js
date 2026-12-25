@@ -1,0 +1,58 @@
+.rock-button {
+    width: 150px;
+    height: 150px;
+
+    /* background-image: url("./download.jpg"); */
+    background-image: url("./rock.png");
+    background-size: cover;
+    background-position: center;
+
+    border: 2px solid white;
+    border-radius: 25px;
+
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+
+    box-shadow: 0px 5px 10px rgba(0,0,0,0.3);
+
+    cursor: pointer;
+    transition: transform 0.2s ease;
+}
+
+.rock-button:hover {
+    transform: scale(1.1);
+}
+
+.rock-button:active {
+    transform: scale(0.95);
+}
+
+.paper-button {
+    background-color: grey;
+    color: white;
+
+    background-image: url("./paper.png");
+    background-position: center;
+    background-size: cover;
+
+    width: 150px;
+    height: 150px;
+
+    border-radius: 25px;
+    border-color: white ;
+}
+
+.paper-button:hover{
+    transform: scale(1.1);
+    transition: transform 0.2s ease;
+}
+
+.rock-button:active {
+    transform: scale(0.95);
+}
+
+h1{
+    color: pink;
+
+}

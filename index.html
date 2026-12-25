@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Since year 11 btw</title>
+        <style>
+            .red-button {
+                background-color: red;
+                color: white;
+                border: none;
+                border-radius: 20px;
+            }
+
+            .purple-button {
+                background-color:  #E8C840;
+                color: white;
+                border-radius: 34px;
+            }
+        </style>
+
+
+
+    </head>
+
+
+    <body>
+        <!-- Comments look like this for some reason -->
+        <h1>This is a heading</h1>
+        <p>This is a paragraph</p>
+
+        <button class="purple-button" onclick="sayHello()">
+            Hello
+        </button>
+
+        <p>
+            This is a 
+            <button title="Interesting" class="red-button" onclick="changeTitle()">
+                button
+            </button> 
+            inside my paragraph
+        </p>
+
+        <script title="click-btn" class="button-click">
+
+            function sayHello(){
+                alert("Konnichiwa? Hello in nihongo?");
+            }
+
+            function changeTitle(){
+                let originalTitle = "Since year 11 btw";
+                let newTitle = "Skibidi";
+
+                for(let i = 0; i <= 100; i++){
+                    if(i % 2 == 0){
+                        document.title = newTitle;
+                    }
+                    else{
+                        document.title = originalTitle;
+                        console.log("Skibidi was replaced")
+                    }
+                }
+            }
+        </script>
+
+    </body>
+</html>
