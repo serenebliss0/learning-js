@@ -10,10 +10,12 @@
 
         <h1>Rock Paper Scissors</h1>
 
-        <button onclick="userChoice = choice.ROCK; compareUser(userChoice);" class="rock-button">Rock</button>
-        <button onclick="userChoice = choice.PAPER; compareUser(userChoice);" class="paper-button">Paper</button>
-        <button onclick="userChoice = choice.SCISSORS; compareUser(userChoice);" class="scissors-button">Scissors</button>
-
+        <div class="buttons-grid">
+            <button onclick="userChoice = choice.ROCK; compareUser(userChoice);" class="rock-button">Rock</button>
+            <button onclick="userChoice = choice.PAPER; compareUser(userChoice);" class="paper-button">Paper</button>
+            <button onclick="userChoice = choice.SCISSORS; compareUser(userChoice);" class="scissors-button">Scissors</button>
+        </div>
+        
         <script src="./rock.js"></script>
     </body>
 </html>
