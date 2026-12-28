@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Objects!</title>
+    </head>
+
+    <body>
+
+    </body>
+
+    <script>
+
+        console.log(localStorage.getItem('message'));
+
+        const product = {
+            name: 'socks',
+            price: 1090,
+
+            fun: function functionSmth(){
+                console.log("Why is my function in here?");
+            }
+
+        };
+
+        console.log(product.name);
+
+        delete product.name;
+        
+        product.fun();
+
+        console.log(product)
+
+        console.log(JSON.stringify(product));
+
+        const jsonString = JSON.stringify(product);
+        console.log(JSON.parse(jsonString));
+
+        localStorage.setItem('message', 'hello');
+        localStorage.setItem('number', JSON.stringify(67));
+
+
+    </script>
+</html>
